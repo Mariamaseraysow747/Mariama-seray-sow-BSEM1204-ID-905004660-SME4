@@ -25,7 +25,7 @@ It contains a header, full name, program, short bio, reasons for studying web de
 ## Author
 Mariama Seray Sow
 
-##Screenshot
+## Screenshot
 
 <img width="1918" height="1002" alt="Screenshot 2026-04-23 151323" src="https://github.com/user-attachments/assets/6270d42c-0def-4b8c-a4cd-ca6d27eef9ae" />
 
